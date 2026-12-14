@@ -1,1 +1,0 @@
-{"subject":{"id":"u301","role":"auditor","branch":"MTL","mfa":true},"action":"read_audit_log","resource":{"type":"audit_log","branch":"MTL"},"context":{"hour":14}}
