@@ -1,0 +1,6 @@
+{
+  "subject": {"id": "u101", "role": "teller", "branch": "MTL", "mfa": true},
+  "action": "approve_transfer",
+  "resource": {"type": "transfer", "branch": "MTL", "owner_id": "customer77", "initiated_by": "u101", "amount": 2400},
+  "context": {"hour": 14}
+}
