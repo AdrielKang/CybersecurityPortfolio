@@ -1,0 +1,12 @@
+<testsuites name="pytest tests">
+<testsuite name="pytest" errors="0" failures="0" skipped="0" tests="8" time="5.059" timestamp="2026-10-07T16:41:26.804653-04:00" hostname="kali">
+<testcase classname="tests.test_assignment2" name="test_P1_normal_mutual_authentication" time="0.008"/>
+<testcase classname="tests.test_assignment2" name="test_P2_replay_authentication_rejected" time="5.009"/>
+<testcase classname="tests.test_assignment2" name="test_P3_tampered_hello_field_fails_verification" time="0.001"/>
+<testcase classname="tests.test_assignment2" name="test_P4_ephemeral_key_substitution_fails" time="0.001"/>
+<testcase classname="tests.test_assignment2" name="test_P5_untrusted_signing_key_rejected" time="0.001"/>
+<testcase classname="tests.test_assignment2" name="test_P6_aead_tampering_fails_closed[ciphertext]" time="0.001"/>
+<testcase classname="tests.test_assignment2" name="test_P6_aead_tampering_fails_closed[nonce]" time="0.001"/>
+<testcase classname="tests.test_assignment2" name="test_P6_aead_tampering_fails_closed[aad]" time="0.000"/>
+</testsuite>
+</testsuites>

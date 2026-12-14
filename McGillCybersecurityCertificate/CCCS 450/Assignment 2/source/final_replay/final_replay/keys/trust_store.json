@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "issuer": "CCCS450-LAB-CA",
+  "caPublicKey": "DueGJkVk9JbtJWPHFKlAMqS2BOLahlI5iCMiLlM3vZc=",
+  "trustedIdentities": {
+    "alice": "651b4c831228473f1a2a5c68414a2a742aefbe70f068cb1452a59bf474228972",
+    "bob": "006ace0ebf49aad4c5e6c9aea6403f5d2f91ac8f1afc6ca2f59bf5349e582de2"
+  }
+}

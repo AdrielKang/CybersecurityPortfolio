@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.15, pytest-9.1.1, pluggy-1.6.0 -- /Library/Frameworks/Python.framework/Versions/3.13/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/joefiore/Desktop/final_replay
+collecting ... collected 3 items
+
+replay.py::test_part3_replay_is_accepted_by_weak_version {"failureCategory": "NONE", "groupID": "g4", "messageType": "TRUST_VERIFY", "result": "SUCCESS", "sessionID": "D/vSSd/8N5VZsrgYkAqUmA==", "timestamp": "2026-10-10T20:28:27.903778+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "SESSION_VALUES", "result": "SUCCESS", "sessionID": "D/vSSd/8N5VZsrgYkAqUmA==", "timestamp": "2026-10-10T20:28:27.903984+00:00"}
+{"failureCategory": "ConnectionError", "groupID": "g4", "messageType": "HANDSHAKE", "result": "FAILURE", "sessionID": "D/vSSd/8N5VZsrgYkAqUmA==", "timestamp": "2026-10-10T20:28:27.904012+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "TRUST_VERIFY", "result": "SUCCESS", "sessionID": "D/vSSd/8N5VZsrgYkAqUmA==", "timestamp": "2026-10-10T20:28:27.904257+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "SESSION_VALUES", "result": "SUCCESS", "sessionID": "D/vSSd/8N5VZsrgYkAqUmA==", "timestamp": "2026-10-10T20:28:27.904301+00:00"}
+{"failureCategory": "ConnectionError", "groupID": "g4", "messageType": "HANDSHAKE", "result": "FAILURE", "sessionID": "D/vSSd/8N5VZsrgYkAqUmA==", "timestamp": "2026-10-10T20:28:27.904318+00:00"}
+PASSED
+replay.py::test_part3_same_replay_is_rejected_by_hardened_version {"failureCategory": "NONE", "groupID": "g4", "messageType": "TRUST_VERIFY", "result": "SUCCESS", "sessionID": "cZfwfklF2EnVUsdB01AGdw==", "timestamp": "2026-10-10T20:28:27.904810+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "SESSION_VALUES", "result": "SUCCESS", "sessionID": "cZfwfklF2EnVUsdB01AGdw==", "timestamp": "2026-10-10T20:28:27.904851+00:00"}
+{"failureCategory": "ConnectionError", "groupID": "g4", "messageType": "HANDSHAKE", "result": "FAILURE", "sessionID": "cZfwfklF2EnVUsdB01AGdw==", "timestamp": "2026-10-10T20:28:27.904865+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "TRUST_VERIFY", "result": "SUCCESS", "sessionID": "cZfwfklF2EnVUsdB01AGdw==", "timestamp": "2026-10-10T20:28:27.905040+00:00"}
+{"failureCategory": "session already used", "groupID": "g4", "messageType": "REPLAY", "result": "FAILURE", "sessionID": "cZfwfklF2EnVUsdB01AGdw==", "timestamp": "2026-10-10T20:28:27.905045+00:00"}
+PASSED
+replay.py::test_part3_weakness_is_isolated_to_weak_flag {"failureCategory": "NONE", "groupID": "g4", "messageType": "TRUST_VERIFY", "result": "SUCCESS", "sessionID": "4MrF3MlOsDb+f/YZpB+Teg==", "timestamp": "2026-10-10T20:28:28.910900+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "SESSION_VALUES", "result": "SUCCESS", "sessionID": "4MrF3MlOsDb+f/YZpB+Teg==", "timestamp": "2026-10-10T20:28:28.911260+00:00"}
+{"failureCategory": "ConnectionError", "groupID": "g4", "messageType": "HANDSHAKE", "result": "FAILURE", "sessionID": "4MrF3MlOsDb+f/YZpB+Teg==", "timestamp": "2026-10-10T20:28:28.911506+00:00"}
+{"failureCategory": "NONE", "groupID": "g4", "messageType": "TRUST_VERIFY", "result": "SUCCESS", "sessionID": "4MrF3MlOsDb+f/YZpB+Teg==", "timestamp": "2026-10-10T20:28:28.914271+00:00"}
+{"failureCategory": "session already used", "groupID": "g4", "messageType": "REPLAY", "result": "FAILURE", "sessionID": "4MrF3MlOsDb+f/YZpB+Teg==", "timestamp": "2026-10-10T20:28:28.914315+00:00"}
+PASSED
+
+============================== 3 passed in 2.03s ===============================

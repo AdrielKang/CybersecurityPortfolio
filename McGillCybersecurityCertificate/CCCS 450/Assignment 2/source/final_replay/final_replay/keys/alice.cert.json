@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "issuer": "CCCS450-LAB-CA",
+  "identity": "alice",
+  "publicKey": "nN/CwA9lwUs6VEmDk8DAbGjaA/KrWgQX8TbIxoXU8ZA=",
+  "publicKeyFingerprint": "651b4c831228473f1a2a5c68414a2a742aefbe70f068cb1452a59bf474228972",
+  "signature": "/kwJHOqBvDM3fmLilYgfsFp1hIXEdN78WdWptN6NKHjh/uioKiUmGyBEEXm1g9Ix6Yaj0jv5WYseERaHHelQAA=="
+}

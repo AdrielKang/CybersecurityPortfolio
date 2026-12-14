@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "issuer": "CCCS450-LAB-CA",
+  "identity": "bob",
+  "publicKey": "bOqp1w2ZWRtWMQL9rxJw9ZontEuk5sti/J8m3lnKyF8=",
+  "publicKeyFingerprint": "006ace0ebf49aad4c5e6c9aea6403f5d2f91ac8f1afc6ca2f59bf5349e582de2",
+  "signature": "RUEVkzOV/iDKWIybhdEpaErtzzj1DwZY3Qfjio8aCXFvGV2xar7pfkkWNIwv7nwq029ZSE1rKRVBW0JDIk7OCQ=="
+}

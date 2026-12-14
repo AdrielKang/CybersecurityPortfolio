@@ -1,0 +1,8 @@
+{"failure_category": null, "group_id": "g4", "message_type": "handshake_completion", "result": "success", "session_id": "p1-session-success", "timestamp_utc": "2026-10-07T20:41:26.845138+00:00"}
+{"failure_category": "replay_detected", "group_id": "g4", "message_type": "CLIENT_HELLO", "result": "rejected", "session_id": "fILYzoTQQGhiJswldaFCPg==", "timestamp_utc": "2026-10-07T20:41:31.855889+00:00"}
+{"failure_category": "signature_failure", "group_id": "g4", "message_type": "CLIENT_HELLO", "result": "rejected", "session_id": "test-session-123", "timestamp_utc": "2026-10-07T20:41:31.857626+00:00"}
+{"failure_category": "signature_failure", "group_id": "g4", "message_type": "CLIENT_HELLO", "result": "rejected", "session_id": "mitm-session", "timestamp_utc": "2026-10-07T20:41:31.858898+00:00"}
+{"failure_category": "untrusted_key_rejected", "group_id": "g4", "message_type": "CLIENT_HELLO", "result": "rejected", "session_id": "untrusted-key-session", "timestamp_utc": "2026-10-07T20:41:31.860046+00:00"}
+{"failure_category": "aead_verification_failed", "group_id": "g4", "message_type": "application_record", "result": "rejected", "session_id": "aead-tamper-session", "timestamp_utc": "2026-10-07T20:41:31.860952+00:00"}
+{"failure_category": "aead_verification_failed", "group_id": "g4", "message_type": "application_record", "result": "rejected", "session_id": "aead-tamper-session", "timestamp_utc": "2026-10-07T20:41:31.861847+00:00"}
+{"failure_category": "aead_verification_failed", "group_id": "g4", "message_type": "application_record", "result": "rejected", "session_id": "aead-tamper-session", "timestamp_utc": "2026-10-07T20:41:31.862659+00:00"}
